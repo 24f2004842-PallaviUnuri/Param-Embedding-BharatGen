@@ -8,6 +8,56 @@ const resultCount = document.getElementById("resultCount");
 const statusMessage = document.getElementById("statusMessage");
 let currentSchemes = [];
 
+const examplesByLanguage = {
+  English: {
+    hint: "Try an example:",
+    placeholder: "Example: I am a farmer and need financial support for seeds...",
+    examples: {
+      farmer: ["Farmer support", "I am a farmer and need financial help"],
+      health: ["Health support", "I need health insurance for my family"],
+      education: ["Education support", "I need a scholarship for college"]
+    }
+  },
+  Hindi: {
+    hint: "एक उदाहरण आज़माएँ:",
+    placeholder: "उदाहरण: मैं एक किसान हूँ और मुझे बीज खरीदने के लिए आर्थिक सहायता चाहिए...",
+    examples: {
+      farmer: ["किसान सहायता", "मैं एक किसान हूँ और मुझे आर्थिक सहायता चाहिए"],
+      health: ["स्वास्थ्य सहायता", "मुझे अपने परिवार के लिए स्वास्थ्य बीमा चाहिए"],
+      education: ["शिक्षा सहायता", "मुझे कॉलेज की पढ़ाई के लिए छात्रवृत्ति चाहिए"]
+    }
+  },
+  Marathi: {
+    hint: "उदाहरण वापरून पाहा:",
+    placeholder: "उदाहरण: मी शेतकरी आहे आणि मला बियाण्यांसाठी आर्थिक मदत हवी आहे...",
+    examples: {
+      farmer: ["शेतकरी सहाय्य", "मी शेतकरी आहे आणि मला आर्थिक मदत हवी आहे"],
+      health: ["आरोग्य सहाय्य", "माझ्या कुटुंबासाठी मला आरोग्य विमा हवा आहे"],
+      education: ["शिक्षण सहाय्य", "मला महाविद्यालयासाठी शिष्यवृत्ती हवी आहे"]
+    }
+  },
+  Gujarati: {
+    hint: "એક ઉદાહરણ અજમાવો:",
+    placeholder: "ઉદાહરણ: હું ખેડૂત છું અને મને બિયારણ માટે આર્થિક સહાય જોઈએ છે...",
+    examples: {
+      farmer: ["ખેડૂત સહાય", "હું ખેડૂત છું અને મને આર્થિક મદદ જોઈએ છે"],
+      health: ["આરોગ્ય સહાય", "મારા પરિવાર માટે મને આરોગ્ય વીમો જોઈએ છે"],
+      education: ["શિક્ષણ સહાય", "મને કોલેજ માટે શિષ્યવૃત્તિ જોઈએ છે"]
+    }
+  }
+};
+
+function updateExamples() {
+  const content = examplesByLanguage[languageSelect.value] || examplesByLanguage.English;
+  document.getElementById("exampleHint").textContent = content.hint;
+  queryInput.placeholder = content.placeholder;
+  document.querySelectorAll(".example-chip").forEach(button => {
+    const [label, query] = content.examples[button.dataset.example];
+    button.textContent = label;
+    button.dataset.query = query;
+  });
+}
+
 function escapeHTML(value) {
   return String(value).replace(/[&<>"']/g, character => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -89,6 +139,8 @@ async function performSearch() {
 }
 
 searchButton.addEventListener("click", performSearch);
+languageSelect.addEventListener("change", updateExamples);
+updateExamples();
 queryInput.addEventListener("keydown", event => {
   if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) performSearch();
 });

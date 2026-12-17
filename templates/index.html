@@ -24,7 +24,7 @@
       <div class="search-panel text-start">
         <label for="queryInput" class="form-label">What kind of help are you looking for?</label>
         <textarea id="queryInput" class="form-control query-input" rows="3"
-          placeholder="Example: I am a farmer and need financial support for seeds..."></textarea>
+          placeholder="Example: I am a farmer and need financial support for seeds..." aria-describedby="exampleHint"></textarea>
         <div class="search-controls">
           <div>
             <label for="languageSelect" class="visually-hidden">Language</label>
@@ -37,11 +37,11 @@
           </div>
           <button id="searchButton" class="btn search-button" type="button">Find schemes</button>
         </div>
-        <div class="example-area">
-          <span class="example-label">Try an example:</span>
-          <button class="example-chip" data-query="I am a farmer and need financial help">Farmer support</button>
-          <button class="example-chip" data-query="I need health insurance for my family">Health support</button>
-          <button class="example-chip" data-query="I need a scholarship for college">Education support</button>
+        <div class="example-area" id="exampleArea" aria-label="Example queries">
+          <span class="example-label" id="exampleHint">Try an example:</span>
+          <button class="example-chip" type="button" data-example="farmer">Farmer support</button>
+          <button class="example-chip" type="button" data-example="health">Health support</button>
+          <button class="example-chip" type="button" data-example="education">Education support</button>
         </div>
       </div>
     </section>
