@@ -4,6 +4,10 @@ JanSahayak helps people discover Indian government schemes by describing the sup
 
 The interface supports queries in English, Hindi, Marathi, and Gujarati. Search results are suggestions; they do not determine eligibility or replace official scheme guidance.
 
+## Live demo
+
+Try JanSahayak at [param-embedding-bharatgen.onrender.com](https://param-embedding-bharatgen.onrender.com/). Search functionality depends on the BharatGen-provided Param2 Embedding API being available and properly configured for the deployment; without API access, searches may not work.
+
 ## Screenshots
 
 ### Search experience
