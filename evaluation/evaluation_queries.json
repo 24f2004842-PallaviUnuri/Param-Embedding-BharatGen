@@ -1,0 +1,18 @@
+[
+  {"id":"farmer_en","language":"English","query":"I am a farmer and need money for seeds and farming costs.","relevant_ids":["SCH_01"]},
+  {"id":"health_en","language":"English","query":"My family needs help paying for hospital treatment.","relevant_ids":["SCH_02"]},
+  {"id":"education_en","language":"English","query":"I am a student looking for financial help with college fees.","relevant_ids":["SCH_04"]},
+  {"id":"housing_en","language":"English","query":"I need support to build or buy a house in the city.","relevant_ids":["SCH_05"]},
+  {"id":"farmer_hi","language":"Hindi","query":"मैं किसान हूँ और बीज तथा खेती के खर्च के लिए आर्थिक मदद चाहता हूँ।","relevant_ids":["SCH_01"]},
+  {"id":"health_hi","language":"Hindi","query":"मेरे परिवार को अस्पताल के इलाज के खर्च में सहायता चाहिए।","relevant_ids":["SCH_02"]},
+  {"id":"education_hi","language":"Hindi","query":"मैं कॉलेज की फीस के लिए छात्रवृत्ति चाहता हूँ।","relevant_ids":["SCH_04"]},
+  {"id":"housing_hi","language":"Hindi","query":"शहर में घर बनाने के लिए सरकारी सहायता चाहिए।","relevant_ids":["SCH_05"]},
+  {"id":"farmer_mr","language":"Marathi","query":"मी शेतकरी आहे. बियाणे आणि शेतीच्या खर्चासाठी आर्थिक मदत हवी आहे.","relevant_ids":["SCH_01"]},
+  {"id":"health_mr","language":"Marathi","query":"माझ्या कुटुंबाला रुग्णालयातील उपचारांच्या खर्चासाठी मदत हवी आहे.","relevant_ids":["SCH_02"]},
+  {"id":"education_mr","language":"Marathi","query":"मला कॉलेजच्या फी साठी शिष्यवृत्ती हवी आहे.","relevant_ids":["SCH_04"]},
+  {"id":"housing_mr","language":"Marathi","query":"शहरात घर बांधण्यासाठी सरकारी आर्थिक मदत मिळेल का?","relevant_ids":["SCH_05"]},
+  {"id":"farmer_gu","language":"Gujarati","query":"હું ખેડૂત છું અને બીજ તથા ખેતીના ખર્ચ માટે આર્થિક મદદ જોઈએ છે.","relevant_ids":["SCH_01"]},
+  {"id":"health_gu","language":"Gujarati","query":"મારા પરિવારને હોસ્પિટલની સારવારના ખર્ચ માટે મદદ જોઈએ છે.","relevant_ids":["SCH_02"]},
+  {"id":"education_gu","language":"Gujarati","query":"કોલેજની ફી માટે મને શિષ્યવૃત્તિ જોઈએ છે.","relevant_ids":["SCH_04"]},
+  {"id":"housing_gu","language":"Gujarati","query":"શહેરમાં ઘર બનાવવા માટે સરકારી આર્થિક સહાય જોઈએ છે.","relevant_ids":["SCH_05"]}
+]

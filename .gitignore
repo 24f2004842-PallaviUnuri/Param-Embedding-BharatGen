@@ -1,0 +1,5 @@
+.env
+venv_embed/
+__pycache__/
+data/scheme_embeddings.json
+evaluation/results/

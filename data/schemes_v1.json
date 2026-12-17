@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": "SCH_01",
+    "name": "PM-KISAN",
+    "category": "Agriculture",
+    "eligibility": "Eligible farmer families owning cultivable land, subject to scheme exclusions.",
+    "benefits": "Financial assistance of Rs. 6000 per year in three installments.",
+    "documents_required": ["Aadhaar", "Bank account details", "Land records"],
+    "official_url": "https://pmkisan.gov.in/",
+    "search_text": "Financial help for farmers, farming expenses, seeds, fertilizers, agricultural support and farmer income."
+  },
+  {
+    "id": "SCH_02",
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Healthcare",
+    "eligibility": "Eligible vulnerable families identified under government criteria.",
+    "benefits": "Health coverage up to Rs. 5 lakh per eligible family per year.",
+    "documents_required": ["Aadhaar", "Ration card or eligibility proof"],
+    "official_url": "https://pmjay.gov.in/",
+    "search_text": "Medical treatment, hospital expenses, health insurance, surgery and healthcare support for eligible families."
+  },
+  {
+    "id": "SCH_03",
+    "name": "PM Mudra Yojana",
+    "category": "Business",
+    "eligibility": "Eligible non-corporate, non-farm micro and small business entrepreneurs.",
+    "benefits": "Loans under Shishu, Kishore, Tarun and Tarun Plus categories.",
+    "documents_required": ["Identity proof", "Address proof", "Business details"],
+    "official_url": "https://www.mudra.org.in/",
+    "search_text": "Small business loan, shop, startup, self employment, business development and financial support."
+  },
+  {
+    "id": "SCH_04",
+    "name": "National Scholarship Portal",
+    "category": "Education",
+    "eligibility": "Students meeting the eligibility requirements of individual scholarships.",
+    "benefits": "Access to various government scholarships for eligible students.",
+    "documents_required": ["Aadhaar", "Income certificate", "Academic records"],
+    "official_url": "https://scholarships.gov.in/",
+    "search_text": "Student scholarship, college fees, school education, financial assistance, study expenses and education support."
+  },
+  {
+    "id": "SCH_05",
+    "name": "PM Awas Yojana Urban",
+    "category": "Housing",
+    "eligibility": "Eligible urban households as per the applicable scheme guidelines.",
+    "benefits": "Housing assistance for eligible urban families.",
+    "documents_required": ["Aadhaar", "Income proof", "Address proof"],
+    "official_url": "https://pmay-urban.gov.in/",
+    "search_text": "Affordable house, home construction, housing assistance, shelter and financial support for urban families."
+  },
+  {
+    "id": "SCH_06",
+    "name": "PM Ujjwala Yojana",
+    "category": "Women Welfare",
+    "eligibility": "Adult women from eligible poor households without an existing LPG connection.",
+    "benefits": "Deposit-free LPG connection subject to scheme conditions.",
+    "documents_required": ["Aadhaar", "Address proof", "Ration card"],
+    "official_url": "https://www.pmuy.gov.in/",
+    "search_text": "Women welfare, free LPG connection, cooking gas, clean fuel and household support."
+  },
+  {
+    "id": "SCH_07",
+    "name": "Atal Pension Yojana",
+    "category": "Pension",
+    "eligibility": "Eligible Indian citizens aged 18 to 40 years with a savings bank or post office account.",
+    "benefits": "Guaranteed minimum monthly pension based on contribution and plan selection.",
+    "documents_required": ["Aadhaar", "Bank account details"],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "search_text": "Old age pension, retirement savings, monthly income, financial security and pension support."
+  },
+  {
+    "id": "SCH_08",
+    "name": "PM Vishwakarma",
+    "category": "Skill Development",
+    "eligibility": "Traditional artisans and craftspeople in eligible trades.",
+    "benefits": "Skill training, toolkit incentives and credit support under scheme conditions.",
+    "documents_required": ["Aadhaar", "Bank details", "Mobile number"],
+    "official_url": "https://pmvishwakarma.gov.in/",
+    "search_text": "Carpenter, blacksmith, tailor, potter, artisan, traditional crafts, skill training, tools and business loans."
+  },
+  {
+    "id": "SCH_09",
+    "name": "Stand-Up India",
+    "category": "Entrepreneurship",
+    "eligibility": "Eligible SC, ST and women entrepreneurs setting up greenfield enterprises.",
+    "benefits": "Bank loan support for eligible greenfield enterprises.",
+    "documents_required": ["Identity proof", "Business plan", "Caste or category proof where applicable"],
+    "official_url": "https://www.standupmitra.in/",
+    "search_text": "Women entrepreneurs, SC ST business owners, startup loans, new business and enterprise development."
+  },
+  {
+    "id": "SCH_10",
+    "name": "PM Fasal Bima Yojana",
+    "category": "Agriculture",
+    "eligibility": "Farmers growing notified crops in notified areas with eligible insurable interest.",
+    "benefits": "Crop insurance against specified agricultural risks.",
+    "documents_required": ["Aadhaar", "Bank details", "Land or cultivation records"],
+    "official_url": "https://pmfby.gov.in/",
+    "search_text": "Crop insurance, crop damage, floods, drought, heavy rainfall, farming losses and agricultural protection."
+  }
+]
