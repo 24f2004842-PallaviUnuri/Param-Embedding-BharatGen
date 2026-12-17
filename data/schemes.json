@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "SCH_01",
+    "name": "PM-KISAN",
+    "category": "Agriculture",
+    "eligibility": "Eligible farmer families owning cultivable land, subject to scheme exclusions.",
+    "benefits": "Financial assistance of Rs. 6000 per year in three installments.",
+    "documents_required": [
+      "Aadhaar",
+      "Bank account details",
+      "Land records"
+    ],
+    "official_url": "https://pmkisan.gov.in/",
+    "search_text": "Financial help for farmers, farming expenses, seeds, fertilizers, agricultural support and farmer income."
+  },
+  {
+    "id": "SCH_02",
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Healthcare",
+    "eligibility": "Eligible vulnerable families identified under government criteria.",
+    "benefits": "Health coverage up to Rs. 5 lakh per eligible family per year.",
+    "documents_required": [
+      "Aadhaar",
+      "Ration card or eligibility proof"
+    ],
+    "official_url": "https://pmjay.gov.in/",
+    "search_text": "Medical treatment, hospital expenses, health insurance, surgery and healthcare support for eligible families."
+  },
+  {
+    "id": "SCH_03",
+    "name": "PM Mudra Yojana",
+    "category": "Business",
+    "eligibility": "Eligible non-corporate, non-farm micro and small business entrepreneurs.",
+    "benefits": "Loans under Shishu, Kishore, Tarun and Tarun Plus categories.",
+    "documents_required": [
+      "Identity proof",
+      "Address proof",
+      "Business details"
+    ],
+    "official_url": "https://www.mudra.org.in/",
+    "search_text": "Small business loan, shop, startup, self employment, business development and financial support."
+  },
+  {
+    "id": "SCH_04",
+    "name": "National Scholarship Portal",
+    "category": "Education",
+    "eligibility": "Students meeting the eligibility requirements of individual scholarships.",
+    "benefits": "Access to various government scholarships for eligible students.",
+    "documents_required": [
+      "Aadhaar",
+      "Income certificate",
+      "Academic records"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "search_text": "Student scholarship, college fees, school education, financial assistance, study expenses and education support."
+  },
+  {
+    "id": "SCH_05",
+    "name": "PM Awas Yojana Urban",
+    "category": "Housing",
+    "eligibility": "Eligible urban households as per the applicable scheme guidelines.",
+    "benefits": "Housing assistance for eligible urban families.",
+    "documents_required": [
+      "Aadhaar",
+      "Income proof",
+      "Address proof"
+    ],
+    "official_url": "https://pmay-urban.gov.in/",
+    "search_text": "Affordable house, home construction, housing assistance, shelter and financial support for urban families."
+  },
+  {
+    "id": "SCH_06",
+    "name": "PM Ujjwala Yojana",
+    "category": "Women Welfare",
+    "eligibility": "Adult women from eligible poor households without an existing LPG connection.",
+    "benefits": "Deposit-free LPG connection subject to scheme conditions.",
+    "documents_required": [
+      "Aadhaar",
+      "Address proof",
+      "Ration card"
+    ],
+    "official_url": "https://www.pmuy.gov.in/",
+    "search_text": "Women welfare, free LPG connection, cooking gas, clean fuel and household support."
+  },
+  {
+    "id": "SCH_07",
+    "name": "Atal Pension Yojana",
+    "category": "Pension",
+    "eligibility": "Eligible Indian citizens aged 18 to 40 years with a savings bank or post office account.",
+    "benefits": "Guaranteed minimum monthly pension based on contribution and plan selection.",
+    "documents_required": [
+      "Aadhaar",
+      "Bank account details"
+    ],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "search_text": "Old age pension, retirement savings, monthly income, financial security and pension support."
+  },
+  {
+    "id": "SCH_08",
+    "name": "PM Vishwakarma",
+    "category": "Skill Development",
+    "eligibility": "Traditional artisans and craftspeople in eligible trades.",
+    "benefits": "Skill training, toolkit incentives and credit support under scheme conditions.",
+    "documents_required": [
+      "Aadhaar",
+      "Bank details",
+      "Mobile number"
+    ],
+    "official_url": "https://pmvishwakarma.gov.in/",
+    "search_text": "Carpenter, blacksmith, tailor, potter, artisan, traditional crafts, skill training, tools and business loans."
+  },
+  {
+    "id": "SCH_09",
+    "name": "Stand-Up India",
+    "category": "Entrepreneurship",
+    "eligibility": "Eligible SC, ST and women entrepreneurs setting up greenfield enterprises.",
+    "benefits": "Bank loan support for eligible greenfield enterprises.",
+    "documents_required": [
+      "Identity proof",
+      "Business plan",
+      "Caste or category proof where applicable"
+    ],
+    "official_url": "https://www.standupmitra.in/",
+    "search_text": "Women entrepreneurs, SC ST business owners, startup loans, new business and enterprise development."
+  },
+  {
+    "id": "SCH_10",
+    "name": "PM Fasal Bima Yojana",
+    "category": "Agriculture",
+    "eligibility": "Farmers growing notified crops in notified areas with eligible insurable interest.",
+    "benefits": "Crop insurance against specified agricultural risks.",
+    "documents_required": [
+      "Aadhaar",
+      "Bank details",
+      "Land or cultivation records"
+    ],
+    "official_url": "https://pmfby.gov.in/",
+    "search_text": "Crop insurance, crop damage, floods, drought, heavy rainfall, farming losses and agricultural protection."
+  },
+  {
+    "id": "SCH_11",
+    "name": "Pradhan Mantri Kisan Maandhan Yojana",
+    "category": "Pension",
+    "eligibility": "Small and marginal landholder farmers meeting age, landholding and exclusion conditions.",
+    "benefits": "Voluntary contributory pension scheme with a minimum assured pension after the prescribed age, subject to contributions and rules.",
+    "documents_required": [],
+    "official_url": "https://maandhan.in/",
+    "search_text": "farmer pension old age income security monthly pension small marginal farmer"
+  },
+  {
+    "id": "SCH_12",
+    "name": "Pradhan Mantri Shram Yogi Maandhan",
+    "category": "Pension",
+    "eligibility": "Eligible unorganised workers within the prescribed entry-age and income limits who are not covered by specified formal-sector social security schemes.",
+    "benefits": "Contributory pension with an assured monthly pension after the prescribed age, subject to scheme rules.",
+    "documents_required": [],
+    "official_url": "https://maandhan.in/",
+    "search_text": "unorganised worker labourer domestic worker street vendor pension retirement"
+  },
+  {
+    "id": "SCH_13",
+    "name": "National Pension System",
+    "category": "Pension",
+    "eligibility": "Eligible individuals meeting the applicable NPS subscriber and account-opening requirements.",
+    "benefits": "Market-linked retirement savings with tax treatment and withdrawal rules governed by applicable regulations.",
+    "documents_required": [],
+    "official_url": "https://www.npscra.nsdl.co.in/",
+    "search_text": "retirement savings pension national pension system NPS investment"
+  },
+  {
+    "id": "SCH_14",
+    "name": "Pradhan Mantri Jan Dhan Yojana",
+    "category": "Banking",
+    "eligibility": "Individuals without a bank account who meet account-opening requirements.",
+    "benefits": "Access to basic banking services; eligible account holders may receive applicable overdraft and insurance-linked benefits under current rules.",
+    "documents_required": [],
+    "official_url": "https://pmjdy.gov.in/",
+    "search_text": "zero balance bank account financial inclusion savings account banking"
+  },
+  {
+    "id": "SCH_15",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "category": "Insurance",
+    "eligibility": "Eligible bank or post-office account holders within the scheme's prescribed entry-age range who provide consent and meet renewal conditions.",
+    "benefits": "Renewable life insurance cover for death due to any cause, subject to policy terms and annual premium.",
+    "documents_required": [],
+    "official_url": "https://jansuraksha.gov.in/",
+    "search_text": "life insurance family death cover low cost insurance"
+  },
+  {
+    "id": "SCH_16",
+    "name": "Pradhan Mantri Suraksha Bima Yojana",
+    "category": "Insurance",
+    "eligibility": "Eligible bank or post-office account holders within the prescribed age range who enrol and maintain premium payment.",
+    "benefits": "Accident insurance for death or disability as defined in the policy, subject to exclusions and claim rules.",
+    "documents_required": [],
+    "official_url": "https://jansuraksha.gov.in/",
+    "search_text": "accident insurance disability accidental death insurance"
+  },
+  {
+    "id": "SCH_17",
+    "name": "Sukanya Samriddhi Account Scheme",
+    "category": "Savings",
+    "eligibility": "A girl child meeting the age and account-opening conditions; account opened by a parent or legal guardian.",
+    "benefits": "Government-backed small-savings account for a girl child's future education and marriage expenses; interest rate is notified periodically.",
+    "documents_required": [],
+    "official_url": "https://www.nsiindia.gov.in/",
+    "search_text": "girl child savings account daughter education future"
+  },
+  {
+    "id": "SCH_18",
+    "name": "Public Provident Fund",
+    "category": "Savings",
+    "eligibility": "Eligible resident individuals subject to account-opening rules.",
+    "benefits": "Long-term government small-savings scheme with notified interest and tax treatment under applicable rules.",
+    "documents_required": [],
+    "official_url": "https://www.nsiindia.gov.in/",
+    "search_text": "PPF savings long term investment tax saving"
+  },
+  {
+    "id": "SCH_19",
+    "name": "Senior Citizens Savings Scheme",
+    "category": "Savings",
+    "eligibility": "Eligible senior citizens and other permitted retirees meeting the account-opening conditions.",
+    "benefits": "Government small-savings deposit scheme with a notified interest rate and prescribed maturity and withdrawal rules.",
+    "documents_required": [],
+    "official_url": "https://www.nsiindia.gov.in/",
+    "search_text": "senior citizen savings retirement deposit quarterly interest post office bank"
+  },
+  {
+    "id": "SCH_20",
+    "name": "Pradhan Mantri Vaya Vandana Yojana",
+    "category": "Pension",
+    "eligibility": "Senior citizens, subject to scheme availability and applicable LIC/government rules.",
+    "benefits": "Pension-oriented annuity product for senior citizens when open for subscription; check current availability and terms.",
+    "documents_required": [],
+    "official_url": "https://licindia.in/",
+    "search_text": "senior citizen pension annuity retirement income"
+  },
+  {
+    "id": "SCH_21",
+    "name": "National Social Assistance Programme",
+    "category": "Social Welfare",
+    "eligibility": "Eligible elderly persons, widows and persons with disabilities from households meeting programme criteria; state top-ups may apply.",
+    "benefits": "Social assistance pensions and family benefit support through its component schemes; amounts and eligibility vary by component and state.",
+    "documents_required": [],
+    "official_url": "https://nsap.nic.in/",
+    "search_text": "old age pension widow pension disability pension poor families"
+  },
+  {
+    "id": "SCH_22",
+    "name": "Indira Gandhi National Old Age Pension Scheme",
+    "category": "Pension",
+    "eligibility": "Eligible older persons from households meeting NSAP poverty and age criteria.",
+    "benefits": "Monthly social assistance pension; central contribution and state supplement depend on current rules.",
+    "documents_required": [],
+    "official_url": "https://nsap.nic.in/",
+    "search_text": "old age pension elderly poor monthly assistance"
+  },
+  {
+    "id": "SCH_23",
+    "name": "Indira Gandhi National Widow Pension Scheme",
+    "category": "Pension",
+    "eligibility": "Eligible widows meeting NSAP age and household criteria.",
+    "benefits": "Monthly social assistance pension, with state-level additions where applicable.",
+    "documents_required": [],
+    "official_url": "https://nsap.nic.in/",
+    "search_text": "widow pension financial assistance women"
+  },
+  {
+    "id": "SCH_24",
+    "name": "Indira Gandhi National Disability Pension Scheme",
+    "category": "Pension",
+    "eligibility": "Eligible persons with severe or multiple disabilities meeting NSAP and state criteria.",
+    "benefits": "Monthly social assistance pension, with state-level additions where applicable.",
+    "documents_required": [],
+    "official_url": "https://nsap.nic.in/",
+    "search_text": "disability pension divyangjan monthly support"
+  },
+  {
+    "id": "SCH_25",
+    "name": "National Family Benefit Scheme",
+    "category": "Social Welfare",
+    "eligibility": "Eligible households meeting NSAP criteria after the death of the primary breadwinner.",
+    "benefits": "One-time financial assistance to the eligible household, subject to current programme rules.",
+    "documents_required": [],
+    "official_url": "https://nsap.nic.in/",
+    "search_text": "family breadwinner death lump sum assistance poor household"
+  },
+  {
+    "id": "SCH_26",
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "category": "Women Welfare",
+    "eligibility": "Eligible pregnant and lactating women meeting scheme conditions; exclusions and repeat-benefit rules apply.",
+    "benefits": "Maternity cash benefit through direct benefit transfer under the applicable instalment and eligibility rules.",
+    "documents_required": [],
+    "official_url": "https://pmmvy.wcd.gov.in/",
+    "search_text": "pregnancy maternity benefit pregnant women nutrition cash assistance"
+  },
+  {
+    "id": "SCH_27",
+    "name": "Mission Saksham Anganwadi and POSHAN 2.0",
+    "category": "Women & Child",
+    "eligibility": "Children, pregnant women, lactating mothers and adolescent girls covered by Anganwadi and programme guidelines.",
+    "benefits": "Nutrition support, early childhood care and related services through Anganwadi systems; services vary by beneficiary group.",
+    "documents_required": [],
+    "official_url": "https://wcd.gov.in/",
+    "search_text": "child nutrition pregnant women lactating mother anganwadi supplementary nutrition"
+  },
+  {
+    "id": "SCH_28",
+    "name": "Beti Bachao Beti Padhao",
+    "category": "Women Welfare",
+    "eligibility": "Communities and stakeholders participating in districts and activities covered by the programme.",
+    "benefits": "Promotes survival, protection and education of the girl child through awareness and coordinated interventions; not a universal cash-transfer scheme.",
+    "documents_required": [],
+    "official_url": "https://wcd.gov.in/",
+    "search_text": "girl child education save daughters gender equality awareness"
+  },
+  {
+    "id": "SCH_29",
+    "name": "Mission Shakti",
+    "category": "Women Welfare",
+    "eligibility": "Women and girls eligible for the services delivered through the programme's component institutions.",
+    "benefits": "Umbrella programme supporting women's safety, security and empowerment through service centres and related interventions.",
+    "documents_required": [],
+    "official_url": "https://wcd.gov.in/",
+    "search_text": "women safety empowerment support helpline shelter"
+  },
+  {
+    "id": "SCH_30",
+    "name": "One Stop Centre Scheme",
+    "category": "Women Welfare",
+    "eligibility": "Women affected by violence who need support, irrespective of caste, class, religion, region or marital status, subject to service protocols.",
+    "benefits": "Integrated support including medical, legal, police, psycho-social and temporary shelter assistance through centres.",
+    "documents_required": [],
+    "official_url": "https://wcd.gov.in/",
+    "search_text": "woman violence help crisis legal medical shelter support"
+  },
+  {
+    "id": "SCH_31",
+    "name": "Women Helpline",
+    "category": "Women Welfare",
+    "eligibility": "Women and girls seeking emergency or non-emergency assistance under the service framework.",
+    "benefits": "Referral and emergency response support through the designated women helpline integrated with local services.",
+    "documents_required": [],
+    "official_url": "https://wcd.gov.in/",
+    "search_text": "women helpline emergency assistance violence support"
+  },
+  {
+    "id": "SCH_32",
+    "name": "Namo Drone Didi",
+    "category": "Women Welfare",
+    "eligibility": "Women self-help groups selected under the programme and meeting implementation requirements.",
+    "benefits": "Support for selected SHGs to provide drone services for agricultural purposes, including training and assistance as specified in programme guidelines.",
+    "documents_required": [],
+    "official_url": "https://www.pib.gov.in/",
+    "search_text": "women self help group drone agriculture spraying farm services training"
+  },
+  {
+    "id": "SCH_33",
+    "name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+    "category": "Healthcare",
+    "eligibility": "Pregnant women, particularly those in the second and third trimesters, accessing participating public health facilities.",
+    "benefits": "Antenatal check-ups and specialist care on designated days to improve pregnancy-risk detection.",
+    "documents_required": [],
+    "official_url": "https://pmsma.mohfw.gov.in/",
+    "search_text": "pregnancy antenatal checkup maternal health doctor"
+  },
+  {
+    "id": "SCH_34",
+    "name": "Janani Suraksha Yojana",
+    "category": "Healthcare",
+    "eligibility": "Pregnant women meeting the programme's category, location and institutional-delivery conditions.",
+    "benefits": "Conditional cash assistance to promote institutional delivery; eligibility and amounts differ by state category and rules.",
+    "documents_required": [],
+    "official_url": "https://nhm.gov.in/",
+    "search_text": "institutional delivery pregnancy cash assistance maternal health"
+  },
+  {
+    "id": "SCH_35",
+    "name": "Janani Shishu Suraksha Karyakram",
+    "category": "Healthcare",
+    "eligibility": "Pregnant women and sick newborns/infants accessing eligible public health institutions.",
+    "benefits": "Entitlements include free delivery-related services and specified treatment, drugs, diagnostics, diet and transport in public facilities.",
+    "documents_required": [],
+    "official_url": "https://nhm.gov.in/",
+    "search_text": "free delivery newborn treatment public hospital maternity"
+  },
+  {
+    "id": "SCH_36",
+    "name": "Universal Immunization Programme",
+    "category": "Healthcare",
+    "eligibility": "Infants, children and pregnant women eligible under the national immunisation schedule.",
+    "benefits": "Free vaccination against vaccine-preventable diseases through public health facilities and outreach sessions.",
+    "documents_required": [],
+    "official_url": "https://nhm.gov.in/",
+    "search_text": "free vaccine child immunization pregnant women vaccination"
+  },
+  {
+    "id": "SCH_37",
+    "name": "National TB Elimination Programme",
+    "category": "Healthcare",
+    "eligibility": "People diagnosed with or at risk of tuberculosis, as covered by public programme services.",
+    "benefits": "Free diagnosis, treatment and patient-support interventions through designated public programme facilities.",
+    "documents_required": [],
+    "official_url": "https://tbcindia.mohfw.gov.in/",
+    "search_text": "TB tuberculosis test treatment medicine patient support"
+  },
+  {
+    "id": "SCH_38",
+    "name": "Nikshay Poshan Yojana",
+    "category": "Healthcare",
+    "eligibility": "Notified TB patients registered in the programme and meeting current benefit rules.",
+    "benefits": "Nutritional support through direct benefit transfer during eligible treatment, subject to current guidelines.",
+    "documents_required": [],
+    "official_url": "https://nikshay.in/",
+    "search_text": "TB patient nutrition financial support direct benefit transfer"
+  },
+  {
+    "id": "SCH_39",
+    "name": "Ayushman Bharat Digital Mission",
+    "category": "Healthcare",
+    "eligibility": "Individuals and health facilities participating in the digital health ecosystem.",
+    "benefits": "Enables digital health IDs and interoperable health-record infrastructure; it is not itself a health-insurance cash benefit.",
+    "documents_required": [],
+    "official_url": "https://abdm.gov.in/",
+    "search_text": "ABHA health ID digital health records medical data"
+  },
+  {
+    "id": "SCH_40",
+    "name": "Ayushman Arogya Mandir",
+    "category": "Healthcare",
+    "eligibility": "People living in areas served by the public primary healthcare facilities.",
+    "benefits": "Expanded comprehensive primary healthcare services, including preventive, promotive and basic curative care.",
+    "documents_required": [],
+    "official_url": "https://nhm.gov.in/",
+    "search_text": "primary health care clinic free checkup village health centre"
+  },
+  {
+    "id": "SCH_41",
+    "name": "Pradhan Mantri Ayushman Bharat Health Infrastructure Mission",
+    "category": "Healthcare",
+    "eligibility": "Public health institutions and communities covered by approved infrastructure projects.",
+    "benefits": "Strengthens public health infrastructure, laboratories, surveillance and critical-care capacity; benefits are delivered through the health system.",
+    "documents_required": [],
+    "official_url": "https://pmabhim.mohfw.gov.in/",
+    "search_text": "hospital infrastructure health laboratory disease surveillance"
+  },
+  {
+    "id": "SCH_42",
+    "name": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana",
+    "category": "Healthcare",
+    "eligibility": "Consumers seeking quality generic medicines through participating Janaushadhi Kendras.",
+    "benefits": "Access to quality-assured generic medicines at lower prices than many branded alternatives; product availability varies.",
+    "documents_required": [],
+    "official_url": "https://janaushadhi.gov.in/",
+    "search_text": "cheap generic medicine affordable pharmacy drugs"
+  },
+  {
+    "id": "SCH_43",
+    "name": "Rashtriya Bal Swasthya Karyakram",
+    "category": "Healthcare",
+    "eligibility": "Children in the programme's specified age groups, including those reached through Anganwadi centres and schools.",
+    "benefits": "Screening, early identification and referral for selected health conditions, defects, deficiencies and developmental delays.",
+    "documents_required": [],
+    "official_url": "https://rbsk.mohfw.gov.in/",
+    "search_text": "child health screening school children disability early treatment"
+  },
+  {
+    "id": "SCH_44",
+    "name": "National Health Mission",
+    "category": "Healthcare",
+    "eligibility": "Communities and eligible patients accessing services under approved national and state health plans.",
+    "benefits": "Supports accessible and affordable public healthcare, maternal and child health, disease control and health-system strengthening.",
+    "documents_required": [],
+    "official_url": "https://nhm.gov.in/",
+    "search_text": "public health rural health maternal child health services"
+  },
+  {
+    "id": "SCH_45",
+    "name": "PM POSHAN",
+    "category": "Education",
+    "eligibility": "Children enrolled in eligible government and government-aided schools and covered by programme guidelines.",
+    "benefits": "Hot cooked meals on school days to improve nutrition and support school participation.",
+    "documents_required": [],
+    "official_url": "https://pmposhan.education.gov.in/",
+    "search_text": "school mid day meal children nutrition government school"
+  },
+  {
+    "id": "SCH_46",
+    "name": "Samagra Shiksha",
+    "category": "Education",
+    "eligibility": "School education institutions, teachers and students covered by approved state and central plans.",
+    "benefits": "Integrated support for school education from pre-primary to senior secondary, including access, equity, quality and teacher support.",
+    "documents_required": [],
+    "official_url": "https://samagra.education.gov.in/",
+    "search_text": "school education teacher training infrastructure inclusive education"
+  },
+  {
+    "id": "SCH_47",
+    "name": "PM SHRI Schools",
+    "category": "Education",
+    "eligibility": "Selected existing schools meeting the programme's selection and implementation criteria.",
+    "benefits": "Development of selected schools as exemplar institutions aligned with the National Education Policy.",
+    "documents_required": [],
+    "official_url": "https://pmshrischools.education.gov.in/",
+    "search_text": "model schools smart classroom quality education"
+  },
+  {
+    "id": "SCH_48",
+    "name": "National Means-cum-Merit Scholarship Scheme",
+    "category": "Education",
+    "eligibility": "Meritorious students from economically weaker sections studying in eligible government, government-aided or local-body schools, subject to exam and income criteria.",
+    "benefits": "Scholarship support to reduce dropout after the middle-school stage; award and continuation conditions apply.",
+    "documents_required": [],
+    "official_url": "https://scholarships.gov.in/",
+    "search_text": "NMMS scholarship class 8 poor meritorious student"
+  },
+  {
+    "id": "SCH_49",
+    "name": "Central Sector Scheme of Scholarship for College and University Students",
+    "category": "Education",
+    "eligibility": "Meritorious students meeting board-performance, income and course conditions, subject to scheme rules.",
+    "benefits": "Financial scholarship support for eligible college and university students; renewal and rate depend on current guidelines.",
+    "documents_required": [],
+    "official_url": "https://scholarships.gov.in/",
+    "search_text": "college university scholarship merit low income student"
+  },
+  {
+    "id": "SCH_50",
+    "name": "National Fellowship for Scheduled Caste Students",
+    "category": "Education",
+    "eligibility": "Eligible SC students admitted to notified research programmes and meeting fellowship conditions.",
+    "benefits": "Fellowship support for eligible research scholars pursuing higher studies, subject to current UGC and ministry rules.",
+    "documents_required": [],
+    "official_url": "https://socialjustice.gov.in/",
+    "search_text": "SC research fellowship PhD scholarship"
+  },
+  {
+    "id": "SCH_51",
+    "name": "National Fellowship for OBC Students",
+    "category": "Education",
+    "eligibility": "Eligible OBC students admitted to notified research programmes and meeting current criteria.",
+    "benefits": "Fellowship assistance for eligible research scholars pursuing M.Phil./Ph.D.-level studies as permitted by current rules.",
+    "documents_required": [],
+    "official_url": "https://socialjustice.gov.in/",
+    "search_text": "OBC fellowship PhD research scholarship"
+  },
+  {
+    "id": "SCH_52",
+    "name": "National Fellowship and Scholarship for Higher Education of ST Students",
+    "category": "Education",
+    "eligibility": "Eligible Scheduled Tribe students meeting the fellowship or scholarship component's admission and income conditions.",
+    "benefits": "Higher-education scholarship and research fellowship support under separate component rules.",
+    "documents_required": [],
+    "official_url": "https://tribal.nic.in/",
+    "search_text": "ST tribal scholarship fellowship college PhD"
+  },
+  {
+    "id": "SCH_53",
+    "name": "Top Class Education Scheme for SC Students",
+    "category": "Education",
+    "eligibility": "Eligible SC students admitted to notified institutions and meeting family-income and other conditions.",
+    "benefits": "Financial assistance for specified educational expenses at notified institutions, subject to scheme ceilings and rules.",
+    "documents_required": [],
+    "official_url": "https://scholarships.gov.in/",
+    "search_text": "SC top class scholarship IIT college fees"
+  },
+  {
+    "id": "SCH_54",
+    "name": "PM YASASVI",
+    "category": "Education",
+    "eligibility": "Eligible students from notified OBC, EBC and DNT communities meeting component-specific conditions.",
+    "benefits": "Scholarship and educational support through the scheme's applicable components; eligibility and coverage vary by component.",
+    "documents_required": [],
+    "official_url": "https://socialjustice.gov.in/",
+    "search_text": "OBC EBC DNT student scholarship school college"
+  },
+  {
+    "id": "SCH_55",
+    "name": "National Overseas Scholarship",
+    "category": "Education",
+    "eligibility": "Eligible candidates from specified disadvantaged categories meeting academic, income and admission requirements.",
+    "benefits": "Financial assistance for approved postgraduate and doctoral study abroad, subject to selection and scheme rules.",
+    "documents_required": [],
+    "official_url": "https://nosmsje.gov.in/",
+    "search_text": "study abroad scholarship SC OBC low income overseas"
+  },
+  {
+    "id": "SCH_56",
+    "name": "Study in India",
+    "category": "Education",
+    "eligibility": "International students seeking admission to participating Indian higher-education institutions.",
+    "benefits": "Information and facilitation for international student admissions; scholarships depend on separate institutional or government offers.",
+    "documents_required": [],
+    "official_url": "https://studyinindia.gov.in/",
+    "search_text": "international student study in India admission scholarship"
+  },
+  {
+    "id": "SCH_57",
+    "name": "PM-USP Special Scholarship Scheme for Jammu & Kashmir and Ladakh",
+    "category": "Education",
+    "eligibility": "Eligible students from Jammu & Kashmir and Ladakh meeting domicile, academic and admission conditions.",
+    "benefits": "Scholarship support for eligible students pursuing approved higher education outside the region, subject to current rules.",
+    "documents_required": [],
+    "official_url": "https://aicte-india.org/",
+    "search_text": "Jammu Kashmir Ladakh student scholarship college"
+  },
+  {
+    "id": "SCH_58",
+    "name": "AICTE Pragati Scholarship",
+    "category": "Education",
+    "eligibility": "Eligible girl students admitted to approved technical degree or diploma programmes, subject to family-income and other conditions.",
+    "benefits": "Scholarship assistance to support girls pursuing technical education; number of awards and amount follow current guidelines.",
+    "documents_required": [],
+    "official_url": "https://www.aicte-india.org/",
+    "search_text": "girl student engineering diploma technical education scholarship"
+  },
+  {
+    "id": "SCH_59",
+    "name": "AICTE Saksham Scholarship",
+    "category": "Education",
+    "eligibility": "Eligible students with disabilities admitted to approved technical programmes and meeting scheme criteria.",
+    "benefits": "Scholarship support for students with disabilities pursuing technical education.",
+    "documents_required": [],
+    "official_url": "https://www.aicte-india.org/",
+    "search_text": "disability scholarship engineering technical diploma"
+  },
+  {
+    "id": "SCH_60",
+    "name": "AICTE Swanath Scholarship",
+    "category": "Education",
+    "eligibility": "Eligible orphan students, wards of parents who died due to specified causes, or wards of eligible armed-forces personnel, as defined by current guidelines.",
+    "benefits": "Financial scholarship support for eligible students in approved technical courses.",
+    "documents_required": [],
+    "official_url": "https://www.aicte-india.org/",
+    "search_text": "orphan student scholarship technical education AICTE"
+  },
+  {
+    "id": "SCH_61",
+    "name": "PM Kaushal Vikas Yojana",
+    "category": "Skill Development",
+    "eligibility": "Candidates eligible for training or certification under currently approved components and batches.",
+    "benefits": "Skill training, assessment and certification support in approved job roles; courses and benefits depend on active implementation.",
+    "documents_required": [],
+    "official_url": "https://www.skillindia.gov.in/",
+    "search_text": "skill training vocational course job certification employment"
+  },
+  {
+    "id": "SCH_62",
+    "name": "Pradhan Mantri Kaushal Kendra",
+    "category": "Skill Development",
+    "eligibility": "Youth seeking skill development through operational centres and available approved courses.",
+    "benefits": "Training infrastructure and access to industry-relevant skill courses under applicable programmes.",
+    "documents_required": [],
+    "official_url": "https://www.skillindia.gov.in/",
+    "search_text": "skill centre vocational training youth job skills"
+  },
+  {
+    "id": "SCH_63",
+    "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "category": "Employment",
+    "eligibility": "Rural poor youth within the prescribed age and eligibility groups, with category-specific relaxations.",
+    "benefits": "Placement-linked skill training and employment support through approved project implementing agencies.",
+    "documents_required": [],
+    "official_url": "https://ddugky.gov.in/",
+    "search_text": "rural youth free training placement job"
+  },
+  {
+    "id": "SCH_64",
+    "name": "Rural Self Employment Training Institutes",
+    "category": "Skill Development",
+    "eligibility": "Rural unemployed youth and aspiring entrepreneurs meeting local RSETI course criteria.",
+    "benefits": "Entrepreneurship and skill training to help participants establish self-employment activities.",
+    "documents_required": [],
+    "official_url": "https://www.rseti.org/",
+    "search_text": "rural self employment business training free course"
+  },
+  {
+    "id": "SCH_65",
+    "name": "National Apprenticeship Promotion Scheme",
+    "category": "Employment",
+    "eligibility": "Establishments and apprentices meeting the Apprentices Act and scheme requirements.",
+    "benefits": "Promotes apprenticeship training through prescribed government support to eligible establishments; support is subject to current guidelines.",
+    "documents_required": [],
+    "official_url": "https://apprenticeshipindia.gov.in/",
+    "search_text": "apprenticeship stipend on the job training fresher"
+  },
+  {
+    "id": "SCH_66",
+    "name": "National Apprenticeship Training Scheme",
+    "category": "Employment",
+    "eligibility": "Eligible graduate, diploma and vocational certificate holders and participating establishments, subject to training rules.",
+    "benefits": "Practical workplace training through apprenticeship opportunities; stipend sharing and duration follow current rules.",
+    "documents_required": [],
+    "official_url": "https://nats.education.gov.in/",
+    "search_text": "NATS graduate diploma apprenticeship internship training"
+  },
+  {
+    "id": "SCH_67",
+    "name": "PM Internship Scheme",
+    "category": "Employment",
+    "eligibility": "Youth meeting the age, education, employment and other eligibility conditions of the current application cycle.",
+    "benefits": "Internship opportunities with participating companies and financial assistance as specified in the active scheme guidelines.",
+    "documents_required": [],
+    "official_url": "https://pminternship.mca.gov.in/",
+    "search_text": "PM internship youth work experience monthly assistance companies"
+  },
+  {
+    "id": "SCH_68",
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Scheme",
+    "category": "Employment",
+    "eligibility": "Rural households whose adult members volunteer for unskilled manual work and register for a job card.",
+    "benefits": "Legal guarantee of up to 100 days of wage employment per rural household per financial year, subject to the Act and notified conditions.",
+    "documents_required": [],
+    "official_url": "https://nrega.nic.in/",
+    "search_text": "MGNREGA 100 days rural employment job card wages"
+  },
+  {
+    "id": "SCH_69",
+    "name": "Deendayal Antyodaya Yojana – National Rural Livelihoods Mission",
+    "category": "Livelihood",
+    "eligibility": "Rural poor households, especially women, mobilised into eligible self-help groups and federations.",
+    "benefits": "Promotes sustainable livelihoods, financial inclusion, capacity building and access to credit for rural poor households.",
+    "documents_required": [],
+    "official_url": "https://aajeevika.gov.in/",
+    "search_text": "rural women self help group SHG livelihood loan"
+  },
+  {
+    "id": "SCH_70",
+    "name": "Deendayal Antyodaya Yojana – National Urban Livelihoods Mission",
+    "category": "Livelihood",
+    "eligibility": "Urban poor individuals and groups covered by urban livelihood programme components.",
+    "benefits": "Supports skill training, self-employment, shelters for the urban homeless and street-vendor livelihoods through applicable components.",
+    "documents_required": [],
+    "official_url": "https://mohua.gov.in/",
+    "search_text": "urban poor skill training self employment homeless livelihood"
+  },
+  {
+    "id": "SCH_71",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi",
+    "category": "Business",
+    "eligibility": "Street vendors identified under the scheme and meeting current lending and verification conditions.",
+    "benefits": "Working-capital loan support through participating lenders, with incentive provisions linked to timely repayment and digital transactions as notified.",
+    "documents_required": [],
+    "official_url": "https://pmsvanidhi.mohua.gov.in/",
+    "search_text": "street vendor small loan cart hawker working capital"
+  },
+  {
+    "id": "SCH_72",
+    "name": "PM Formalisation of Micro Food Processing Enterprises Scheme",
+    "category": "Business",
+    "eligibility": "Micro food-processing units and eligible groups such as SHGs, FPOs and cooperatives meeting component criteria.",
+    "benefits": "Credit-linked subsidy, capacity building and branding/marketing support under applicable components and limits.",
+    "documents_required": [],
+    "official_url": "https://pmfme.mofpi.gov.in/",
+    "search_text": "food processing small business subsidy machinery loan"
+  },
+  {
+    "id": "SCH_73",
+    "name": "Agriculture Infrastructure Fund",
+    "category": "Agriculture",
+    "eligibility": "Eligible farmers, FPOs, PACS, agri-entrepreneurs, startups and other permitted entities investing in eligible post-harvest or community farming assets.",
+    "benefits": "Financing support for eligible agriculture infrastructure projects, including interest subvention and credit-guarantee provisions under scheme rules.",
+    "documents_required": [],
+    "official_url": "https://agriinfra.dac.gov.in/",
+    "search_text": "warehouse cold storage processing agriculture infrastructure loan"
+  },
+  {
+    "id": "SCH_74",
+    "name": "Formation and Promotion of 10,000 Farmer Producer Organizations",
+    "category": "Agriculture",
+    "eligibility": "Eligible farmer groups and FPOs formed or supported through designated implementing agencies.",
+    "benefits": "Support for formation, capacity building and handholding of FPOs, with applicable equity-grant and credit-guarantee provisions.",
+    "documents_required": [],
+    "official_url": "https://sfacindia.com/",
+    "search_text": "FPO farmer producer organisation group business support"
+  },
+  {
+    "id": "SCH_75",
+    "name": "Soil Health Card Scheme",
+    "category": "Agriculture",
+    "eligibility": "Farmers whose soil samples are collected through the programme and covered by state implementation.",
+    "benefits": "Soil nutrient status and crop-wise fertiliser recommendations to support balanced nutrient management.",
+    "documents_required": [],
+    "official_url": "https://soilhealth.dac.gov.in/",
+    "search_text": "soil test soil health card fertilizer recommendation farmer"
+  },
+  {
+    "id": "SCH_76",
+    "name": "Pradhan Mantri Krishi Sinchayee Yojana",
+    "category": "Agriculture",
+    "eligibility": "Farmers and project beneficiaries covered by approved irrigation and watershed components.",
+    "benefits": "Supports irrigation access, water-use efficiency and watershed development through its components; assistance varies by component and state.",
+    "documents_required": [],
+    "official_url": "https://pmksy.gov.in/",
+    "search_text": "irrigation drip sprinkler water conservation farm subsidy"
+  },
+  {
+    "id": "SCH_77",
+    "name": "Per Drop More Crop",
+    "category": "Agriculture",
+    "eligibility": "Farmers adopting eligible micro-irrigation systems under state implementation guidelines.",
+    "benefits": "Financial assistance for eligible drip and sprinkler irrigation systems to improve water-use efficiency.",
+    "documents_required": [],
+    "official_url": "https://pmksy.gov.in/",
+    "search_text": "drip irrigation sprinkler subsidy water saving agriculture"
+  },
+  {
+    "id": "SCH_78",
+    "name": "National Agriculture Market (e-NAM)",
+    "category": "Agriculture",
+    "eligibility": "Farmers, traders, FPOs and other market participants registered with participating regulated markets.",
+    "benefits": "Electronic trading platform connecting participating agricultural markets to improve price discovery and market access.",
+    "documents_required": [],
+    "official_url": "https://enam.gov.in/",
+    "search_text": "sell crops online mandi market price farmer trading"
+  },
+  {
+    "id": "SCH_79",
+    "name": "Kisan Credit Card Scheme",
+    "category": "Agriculture",
+    "eligibility": "Farmers and other eligible agricultural borrowers meeting lending-bank norms, including eligible allied activities.",
+    "benefits": "Flexible institutional credit for crop cultivation and eligible allied agricultural needs; limits and interest terms depend on bank and current rules.",
+    "documents_required": [],
+    "official_url": "https://www.myscheme.gov.in/",
+    "search_text": "KCC crop loan farmer credit seeds fertilizer agriculture"
+  },
+  {
+    "id": "SCH_80",
+    "name": "Interest Subvention Scheme for Short-Term Crop Loans",
+    "category": "Agriculture",
+    "eligibility": "Eligible farmers obtaining qualifying short-term crop loans through participating lending institutions.",
+    "benefits": "Interest support on eligible crop loans, including prompt-repayment incentives where applicable; rates and conditions are notified periodically.",
+    "documents_required": [],
+    "official_url": "https://www.myscheme.gov.in/",
+    "search_text": "crop loan interest subsidy short term agriculture loan"
+  },
+  {
+    "id": "SCH_81",
+    "name": "National Beekeeping and Honey Mission",
+    "category": "Agriculture",
+    "eligibility": "Beekeepers, entrepreneurs, FPOs and institutions covered by approved programme activities.",
+    "benefits": "Promotes scientific beekeeping, honey production, processing, marketing and related infrastructure through approved projects.",
+    "documents_required": [],
+    "official_url": "https://nbb.gov.in/",
+    "search_text": "beekeeping honey production training subsidy bee farmer"
+  },
+  {
+    "id": "SCH_82",
+    "name": "Rashtriya Gokul Mission",
+    "category": "Agriculture",
+    "eligibility": "Eligible livestock farmers, breeders, institutions and implementing agencies involved in indigenous bovine development.",
+    "benefits": "Supports conservation and development of indigenous bovine breeds, genetic improvement and related infrastructure.",
+    "documents_required": [],
+    "official_url": "https://dahd.nic.in/",
+    "search_text": "indigenous cow buffalo breed dairy livestock farmer"
+  },
+  {
+    "id": "SCH_83",
+    "name": "National Livestock Mission",
+    "category": "Agriculture",
+    "eligibility": "Eligible individuals, FPOs, SHGs, cooperatives and organisations undertaking approved livestock-sector activities.",
+    "benefits": "Entrepreneurship and development support for specified livestock, feed and fodder activities under current components.",
+    "documents_required": [],
+    "official_url": "https://nlm.udyamimitra.in/",
+    "search_text": "goat sheep poultry fodder livestock business subsidy"
+  },
+  {
+    "id": "SCH_84",
+    "name": "Pradhan Mantri Matsya Sampada Yojana",
+    "category": "Fisheries",
+    "eligibility": "Fishers, fish farmers, entrepreneurs, cooperatives, FPOs and other eligible fisheries-sector beneficiaries.",
+    "benefits": "Supports fisheries production, infrastructure, value chains, technology and livelihoods through approved components.",
+    "documents_required": [],
+    "official_url": "https://pmmsy.dof.gov.in/",
+    "search_text": "fisheries fish farming aquaculture subsidy boat cold chain"
+  },
+  {
+    "id": "SCH_85",
+    "name": "Kisan Rail",
+    "category": "Agriculture",
+    "eligibility": "Farmers, traders and other users transporting notified agricultural produce on available rail services.",
+    "benefits": "Dedicated rail logistics services intended to improve movement of perishable agricultural produce; availability and rates depend on operations.",
+    "documents_required": [],
+    "official_url": "https://indianrailways.gov.in/",
+    "search_text": "transport fruits vegetables perishable crop rail farmer"
+  },
+  {
+    "id": "SCH_86",
+    "name": "PM Kisan Sampada Yojana",
+    "category": "Food Processing",
+    "eligibility": "Eligible food-processing businesses, organisations and project applicants under notified component guidelines.",
+    "benefits": "Support for food-processing infrastructure, cold chains, value addition and related projects through approved components.",
+    "documents_required": [],
+    "official_url": "https://mofpi.gov.in/",
+    "search_text": "food processing cold chain food park infrastructure grant"
+  },
+  {
+    "id": "SCH_87",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "category": "Energy",
+    "eligibility": "Residential electricity consumers meeting rooftop-solar installation, DISCOM and scheme conditions.",
+    "benefits": "Central financial assistance for eligible residential rooftop solar systems; subsidy depends on system capacity and current guidelines.",
+    "documents_required": [],
+    "official_url": "https://pmsuryaghar.gov.in/",
+    "search_text": "rooftop solar home electricity subsidy free electricity"
+  },
+  {
+    "id": "SCH_88",
+    "name": "PM-KUSUM",
+    "category": "Energy",
+    "eligibility": "Eligible farmers, farmer groups, cooperatives, panchayats and other permitted entities under component guidelines.",
+    "benefits": "Supports decentralised renewable energy, standalone solar agriculture pumps and solarisation of grid-connected pumps; subsidy shares vary by component and state.",
+    "documents_required": [],
+    "official_url": "https://pmkusum.mnre.gov.in/",
+    "search_text": "solar pump agriculture electricity farmer subsidy"
+  },
+  {
+    "id": "SCH_89",
+    "name": "UJALA Scheme",
+    "category": "Energy",
+    "eligibility": "Households and other consumers purchasing eligible energy-efficient LED products through programme channels.",
+    "benefits": "Promotes affordable energy-efficient LED lighting to reduce electricity consumption; availability and prices depend on distribution channels.",
+    "documents_required": [],
+    "official_url": "https://www.eeslindia.org/",
+    "search_text": "LED bulb cheap electricity saving energy"
+  },
+  {
+    "id": "SCH_90",
+    "name": "Saubhagya – Pradhan Mantri Sahaj Bijli Har Ghar Yojana",
+    "category": "Energy",
+    "eligibility": "Eligible households targeted under the programme's household electrification framework; current implementation status should be checked locally.",
+    "benefits": "Programme aimed to provide last-mile electricity connections to unelectrified households; new connection availability is subject to current utility rules.",
+    "documents_required": [],
+    "official_url": "https://powermin.gov.in/",
+    "search_text": "electricity connection rural household power"
+  },
+  {
+    "id": "SCH_91",
+    "name": "Jal Jeevan Mission",
+    "category": "Water & Sanitation",
+    "eligibility": "Rural households in villages covered by the mission and state implementation plans.",
+    "benefits": "Aims to provide functional household tap-water connections and improve drinking-water service delivery in rural areas.",
+    "documents_required": [],
+    "official_url": "https://jaljeevanmission.gov.in/",
+    "search_text": "tap water connection drinking water rural home"
+  },
+  {
+    "id": "SCH_92",
+    "name": "Swachh Bharat Mission – Gramin",
+    "category": "Sanitation",
+    "eligibility": "Rural communities and eligible households covered by state and local implementation guidelines.",
+    "benefits": "Supports rural sanitation, ODF sustainability and solid/liquid waste management; household incentives depend on current guidelines.",
+    "documents_required": [],
+    "official_url": "https://swachhbharatmission.ddws.gov.in/",
+    "search_text": "rural toilet construction sanitation waste management"
+  },
+  {
+    "id": "SCH_93",
+    "name": "Swachh Bharat Mission – Urban 2.0",
+    "category": "Sanitation",
+    "eligibility": "Urban local bodies and city residents benefiting from approved sanitation and waste-management activities.",
+    "benefits": "Supports garbage-free cities, source segregation, waste processing and sanitation infrastructure through urban local bodies.",
+    "documents_required": [],
+    "official_url": "https://mohua.gov.in/",
+    "search_text": "urban cleanliness waste management toilet sanitation city"
+  },
+  {
+    "id": "SCH_94",
+    "name": "Pradhan Mantri Awas Yojana – Gramin",
+    "category": "Housing",
+    "eligibility": "Rural households identified as eligible under the programme's deprivation and verification criteria.",
+    "benefits": "Financial assistance for construction of a pucca house for eligible rural households; amount and convergence benefits depend on location and rules.",
+    "documents_required": [],
+    "official_url": "https://pmayg.nic.in/",
+    "search_text": "rural house construction housing grant poor family"
+  },
+  {
+    "id": "SCH_95",
+    "name": "Pradhan Mantri Awas Yojana – Urban 2.0",
+    "category": "Housing",
+    "eligibility": "Eligible urban families in the scheme's income and other beneficiary categories, subject to component-specific conditions.",
+    "benefits": "Assistance for affordable urban housing through applicable verticals; contribution and benefit depend on category and component guidelines.",
+    "documents_required": [],
+    "official_url": "https://pmay-urban.gov.in/",
+    "search_text": "urban house affordable housing home loan subsidy"
+  },
+  {
+    "id": "SCH_96",
+    "name": "AMRUT 2.0",
+    "category": "Water & Sanitation",
+    "eligibility": "Urban local bodies and residents in cities covered by approved projects.",
+    "benefits": "Improves urban water supply, sewerage/septage management and water-body rejuvenation through city projects.",
+    "documents_required": [],
+    "official_url": "https://amrut.gov.in/",
+    "search_text": "urban water supply sewerage drainage city infrastructure"
+  },
+  {
+    "id": "SCH_97",
+    "name": "PM Gram Sadak Yojana",
+    "category": "Infrastructure",
+    "eligibility": "Rural habitations and road projects selected under programme eligibility and planning criteria.",
+    "benefits": "Provides all-weather road connectivity to eligible rural habitations and upgrades selected rural roads.",
+    "documents_required": [],
+    "official_url": "https://pmgsy.nic.in/",
+    "search_text": "village road connectivity rural infrastructure"
+  },
+  {
+    "id": "SCH_98",
+    "name": "Prime Minister's Employment Generation Programme",
+    "category": "Entrepreneurship",
+    "eligibility": "Eligible individuals and institutions proposing new micro-enterprises, subject to age, education, project and other scheme conditions.",
+    "benefits": "Margin-money subsidy linked to bank finance for setting up eligible new micro-enterprises; subsidy rates and project ceilings depend on category and location.",
+    "documents_required": [],
+    "official_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "search_text": "PMEGP new business startup subsidy self employment manufacturing service unit loan"
+  },
+  {
+    "id": "SCH_99",
+    "name": "Raising and Accelerating MSME Performance (RAMP)",
+    "category": "Business",
+    "eligibility": "MSMEs and ecosystem institutions benefiting from approved central and state interventions; individual support depends on the specific component.",
+    "benefits": "Improves MSME access to markets, finance, technology and institutional capacity through programme interventions; not a universal direct cash grant.",
+    "documents_required": [],
+    "official_url": "https://ramp.msme.gov.in/",
+    "search_text": "MSME small business improve finance market access technology capacity development"
+  },
+  {
+    "id": "SCH_100",
+    "name": "Credit Guarantee Fund Trust for Micro and Small Enterprises",
+    "category": "Business",
+    "eligibility": "Eligible micro and small enterprises seeking collateral-free credit from member lending institutions.",
+    "benefits": "Credit guarantee coverage to lenders for eligible MSE loans; it is a guarantee mechanism, not a direct grant to borrowers.",
+    "documents_required": [],
+    "official_url": "https://www.cgtmse.in/",
+    "search_text": "MSME collateral free business loan credit guarantee"
+  }
+]

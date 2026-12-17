@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
 ROOT = Path(__file__).resolve().parent
-DATA_FILE = ROOT / "data" / "schemes_v1.json"
+DATA_FILE = ROOT / "data" / "schemes.json"
 INDEX_FILE = ROOT / "data" / "scheme_embeddings.json"
 API_URL = "https://api-3cf4b59f.bharatgen.com/v1/embeddings"
 MODEL = "param2-embedding"

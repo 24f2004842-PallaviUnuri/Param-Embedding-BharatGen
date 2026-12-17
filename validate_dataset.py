@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-DATA_FILE = Path("data/schemes_v1.json")
+DATA_FILE = Path("data/schemes.json")
 
 REQUIRED_FIELDS = {
     "id",
