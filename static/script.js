@@ -66,7 +66,16 @@ async function performSearch() {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query, language })
     });
-    const data = await response.json();
+    const responseText = await response.text();
+    let data;
+    try {
+      data = JSON.parse(responseText);
+    } catch {
+      if (!response.ok) {
+        throw new Error(`Search service returned an HTML or invalid response (HTTP ${response.status}). Check the Render service status and deploy logs.`);
+      }
+      throw new Error("Search service returned an invalid response. Check the Render deploy logs.");
+    }
     if (!response.ok) throw new Error(data.error || "Search failed.");
     renderResults(data.results, query, language);
     statusMessage.textContent = data.results.length ? `Search completed in ${data.latency_ms} ms.` : "No matching schemes found.";
